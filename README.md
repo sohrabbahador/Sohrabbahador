@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center">👋 خوش آمدید</h1>
 
-<!--
-**sohrabbahador/Sohrabbahador** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+برای آشنایی بیشتر با فعالیت‌ها و محتوای من، لطفاً وارد وب‌سایت یا صفحهٔ اینستاگرام شوید:
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+🌐 <a href="https://sohrabbahador.ir">sohrabbahador.ir</a>  
+📸 <a href="https://instagram.com/sohrabbahador.ir">instagram.com/sohrabbahador.ir</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<p align="center">
+✨ ممنون که وقت گذاشتید ✨  
+</p>
